@@ -1,0 +1,6 @@
+@WebApiConfigureSwaggerShalvin_HostAddress = http://localhost:5294
+
+GET {{WebApiConfigureSwaggerShalvin_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
